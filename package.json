@@ -1,0 +1,18 @@
+{
+  "name": "figma-integration",
+  "version": "1.0.0",
+  "description": "Figma API integration for extracting design tokens and assets",
+  "main": "src/index.js",
+  "type": "module",
+  "scripts": {
+    "start": "node src/index.js",
+    "dev": "node --watch src/index.js",
+    "test": "node --test src/**/*.test.js"
+  },
+  "dependencies": {
+    "dotenv": "^16.4.5",
+    "node-fetch": "^3.3.2"
+  },
+  "keywords": ["figma", "design-tokens", "api"],
+  "license": "MIT"
+}
